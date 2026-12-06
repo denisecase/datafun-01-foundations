@@ -214,7 +214,7 @@ def main() -> None:
     plt.show()
 
     LOG.info("===================================")
-    LOG.info("END main() - Executed successfully!")
+    LOG.info("Executed successfully!")
     LOG.info("===================================")
 
 
