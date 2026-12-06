@@ -197,7 +197,7 @@ One **.py** file typically defines one **module**.
 For example:
 
 ```text
-app.py
+main.py
 ```
 
 ### Module
@@ -208,7 +208,7 @@ A module's name is its file name without the **.py** extension.
 For example:
 
 ```shell
-uv run python -m datafun.app
+uv run python -m datafun.main
 ```
 
 This command runs the module named **app** inside the **datafun** package.
@@ -223,7 +223,7 @@ only when the file is run directly.
 For example:
 
 ```text
-src/datafun/app.py
+src/datafun/main.py
 ```
 
 ### Package
@@ -238,7 +238,7 @@ For example:
 src/
   datafun/
     __init__.py
-    app.py
+    main.py
 ```
 
 ## 4. Python: Running Code
@@ -252,7 +252,7 @@ the terminal accepts typed commands.
 For example:
 
 ```shell
-uv run python -m datafun.app
+uv run python -m datafun.main
 ```
 
 ### Execute / run
@@ -264,7 +264,7 @@ so the computer carries out its instructions.
 For example, this command runs the `app` module.
 
 ```shell
-uv run python -m datafun.app
+uv run python -m datafun.main
 ```
 
 ### Import

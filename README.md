@@ -77,7 +77,7 @@ That is, a longer bill may indicate a larger body mass.
 
 - **data/** - the CSV data file
 - **docs/** - the project narrative and documentation
-- **src/datafun/app.py** - the Python logic
+- **src/datafun/main.py** - the Python logic
 - **zensical.toml** - documentation site config
 
 ## Get this Example Project
@@ -182,7 +182,7 @@ Open a VS Code terminal (menu: `Terminal` / `New Terminal`) and run:
 git pull
 
 # run the module
-uv run python -m datafun.app
+uv run python -m datafun.main
 
 # do chores
 uv run ruff format .
