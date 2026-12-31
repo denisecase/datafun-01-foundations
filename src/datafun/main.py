@@ -46,10 +46,10 @@ import logging
 from pathlib import Path
 from typing import Final
 
-from datafun_toolkit.logger import get_logger, log_header, log_path
 from eda_vizkit import save_chart, show_numeric_relationship
 import matplotlib.pyplot as plt
 import pandas as pd
+from privacy_logger.logger import get_logger, log_header, log_path
 
 from datafun.utils_data import get_analyst_description, inspect
 

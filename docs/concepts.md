@@ -211,7 +211,7 @@ For example:
 uv run python -m datafun.main
 ```
 
-This command runs the module named **app** inside the **datafun** package.
+This command runs the module named **main** inside the **datafun** package.
 
 ### Script
 
@@ -230,7 +230,7 @@ src/datafun/main.py
 
 A **package** is a folder that groups related Python modules.
 
-In **datafun.app**, the dot separates the package name from the module name.
+In **datafun.main**, the dot separates the package name from the module name.
 These projects include a special init file in the package folder.
 For example:
 
@@ -261,7 +261,7 @@ To **execute** or **run** a program means to start it
 so the computer carries out its instructions.
 
 "Execute" and "run" mean the same thing.
-For example, this command runs the `app` module.
+For example, this command runs the `main` module.
 
 ```shell
 uv run python -m datafun.main
@@ -275,7 +275,7 @@ so its tools, classes, functions, or constants can be used.
 The Python Standard Library includes many useful modules that are available
 without downloading additional packages.
 For example, **logging** and **typing** come from the Standard Library.
-Other packages, such as pandas and **datafun-toolkit**, are project dependencies.
+Other packages, such as pandas and **privacy-logger**, are project dependencies.
 They are listed in **pyproject.toml** and installed into the
 project environment by a tool such as **uv**.
 For example:
@@ -284,7 +284,7 @@ For example:
 import logging
 from typing import Final
 
-from datafun_toolkit.logger import get_logger
+from privacy_logger.logger import get_logger
 import pandas as pd
 ```
 
