@@ -35,7 +35,7 @@ so the README, docs/, and src/ present **your work**.
 Run your finished project and commit **project.log**
 as evidence that it ran successfully.
 
-The example projects are MIT licensed.
+See the example project [LICENSE](https://github.com/denisecase/datafun-01-foundations/blob/main/LICENSE).
 You are free to use and modify as you like.
 
 ---
